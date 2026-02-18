@@ -8,8 +8,7 @@
   <title>Portada | Good Vibrations</title>
 
   <meta name="author" content="Adrián Galán Pacheco">
-  <!-- TODO: Improve description -->
-  <meta name="description" content="Portada Good Vibrations">
+  <meta name="description" content="Good Vibrations, el sitio qu erecoge música que se adapta a tu estilo de ánimo.">
 
   <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
   <link rel="stylesheet" href="css/estilos.css">
@@ -18,112 +17,135 @@
 <body>
 
   <header>
-    <a href="index.html"><img src="img/logo.webp" alt="Logotipo de Good Vibrations"></a>
+    <a href="index.html" class="logo"><img src="img/logo.webp" alt="Logotipo de Good Vibrations"></a>
 
-    <nav>
+    <nav class="nav">
       <ul>
-        <li><a href="categorias.html">Categorías</a></li>
-        <li><a href="revista.html">Revista</a></li>
+        <li><a href="categorias.html" class="link-nav">Categorías</a></li>
+        <li><a href="revista.html" class="link-nav">Revista</a></li>
       </ul>
     </nav>
 
-    <a href="">Iniciar la sesión</a>
+    <a href="" class="login link-button">Iniciar la sesión</a>
   </header>
 
-  <main>
+  <main class="index">
 
-    <section>
+    <section class="section first brown centered">
       <h1 lang="en">Good Vibrations</h1>
 
-      <form action="" method="post">
-        <div>
-          <input type="text" placeholder="Busca una canción...">
-          <button type="submit">Buscar</button>
+      <form action="#" method="post">
+        <div class="search-field">
+          <input type="text" placeholder="Busca una canción..." class="search">
+          <button type="submit" class="search">Buscar</button>
         </div>
       </form>
     </section>
 
-    <section>
+    <section class="section white centered">
       <h2>Encuentra la canción perfecta para cada momento</h2>
 
-      <ul>
-        <li><a href="categorias.html#random">Aleatorio</a></li>
-        <li><a href="categorias.html#love">Amor</a></li>
-        <li><a href="categorias.html#good-vibes">Buen rollo</a></li>
-        <li><a href="categorias.html#celebration">Celebración</a></li>
-        <li><a href="categorias.html#motivation">Motivación</a></li>
-        <li><a href="categorias.html#sadness">Tristeza</a></li>
+      <ul class="categories">
+        <li><a href="categorias.html#random" class="link-button random">Aleatorio</a></li>
+        <li><a href="categorias.html#love" class="link-button love">Amor</a></li>
+        <li><a href="categorias.html#good-vibes" class="link-button good-vibes">Buen rollo</a></li>
+        <li><a href="categorias.html#celebration" class="link-button celebration">Celebración</a></li>
+        <li><a href="categorias.html#motivation" class="link-button motivation">Motivación</a></li>
+        <li><a href="categorias.html#sadness" class="link-button sadness">Tristeza</a></li>
       </ul>
     </section>
 
-    <section>
+    <section class="section colored">
       <h2>Música que conecta contigo</h2>
 
-      <figure>
-        <img src="img/about.jpg" alt="Imagen de una chica escuchando música, realizada por Marcelo Chagas">
-        <figcaption>Foto de <a href="https://www.pexels.com/es-es/@marcelochagas" target="_blank">Marcelo Chagas</a>
-        </figcaption>
-      </figure>
+      <div class="two-col">
+        <figure>
+          <img src="img/about.jpg" alt="Imagen de una chica escuchando música, realizada por Marcelo Chagas">
+          <figcaption>Foto de <a href="https://www.pexels.com/es-es/@marcelochagas" target="_blank"
+              class="link-text">Marcelo Chagas</a>
+          </figcaption>
+        </figure>
 
-      <p>En <b lang="en">Good Vibrations</b> seleccionamos canciones para que te acompañen en todo momento. Hay una
-        canción para
-        cada ocasión. No importa si estás contento o si estás triste, si necesitas una motivación extra para encarar el
-        día o si quieres celebrar… aquí encontrarás la canción que coincida con tu energía. Explora nuestras playlists
-        temáticas, descubre historias detrás de las canciones y encuentra cada día una melodía que sintonice contigo.
-      </p>
+        <p>En <b lang="en">Good Vibrations</b> seleccionamos canciones para que te acompañen en todo momento. Hay una
+          canción para
+          cada ocasión. No importa si estás contento o si estás triste, si necesitas una motivación extra para encarar
+          el
+          día o si quieres celebrar… aquí encontrarás la canción que coincida con tu energía. Explora nuestras playlists
+          temáticas, descubre historias detrás de las canciones y encuentra cada día una melodía que sintonice contigo.
+        </p>
+      </div>
     </section>
 
-    <section>
+    <section class="section brown low-gap">
       <h2 id="daily-song">La canción del dia</h2>
 
-      <div>
-        <h4 lang="en">Good vibrations</h4>
+      <div class="two-col daily-song">
+        <div class="section daily-song">
+          <h3 lang="en"><cite>Good vibrations</cite></h3>
 
-        <ul>
-          <li>Artista: <span lang="en">The Beach Boys</span></li>
-          <li>Publicación: <time datetime="1966-10-10">10 de octubre de 1966</time></li>
-          <li>Duración: 03:35</li>
-          <li>Idioma: inglés</li>
-          <li>Estado de ánimo: <span></span> Buen Rollo</li>
-        </ul>
+          <ul>
+            <li>Artista: <span lang="en">The Beach Boys</span></li>
+            <li>Publicación: <time datetime="1966-10-10">10 de octubre de 1966</time></li>
+            <li>Duración: 03:35</li>
+            <li>Idioma: inglés</li>
+            <li>Estado de ánimo: <span class="good-vibes"></span> Buen Rollo</li>
+          </ul>
 
-        <blockquote lang="en">
-          I, I love the colorful clothes she wears<br>
-          And the way the sunlight plays upon her hair<br>
-          I hear the sound of a gentle word<br>
-          On the wind that lifts her perfume through the air<br>
-          ...
-        </blockquote>
+          <blockquote lang="en">
+            I, I love the colorful clothes she wears<br>
+            And the way the sunlight plays upon her hair<br>
+            I hear the sound of a gentle word<br>
+            On the wind that lifts her perfume through the air<br>
+            ...
+          </blockquote>
 
-        <p><a href="https://www.youtube.com/watch?v=apBWI6xrbLY" target="_blank">Escúchala en Youtube</a></p>
+          <p><a href="https://www.youtube.com/watch?v=apBWI6xrbLY" target="_blank" class="link-text yt">Escúchala en
+              Youtube</a></p>
+        </div>
+
+        <div class="index-form">
+          <p>Dinos qué canción debería estar en las <i lang="en">playlists</i> de <b lang="en">Good Vibrations</b>.</p>
+
+          <form action="#" method="post">
+            <div class="field">
+              <label for="title">Título de la canción</label>
+              <input type="text" name="title" id="title" placeholder="ej. Imagine">
+            </div>
+
+            <div class="field">
+              <label for="artist">Artista</label>
+              <input type="text" name="artist" id="artist" placeholder="ej. John Lennon">
+            </div>
+
+            <div class="field">
+              <label for="recommendation">¿Por qué la recomiendas?</label>
+              <textarea name="recommendation" id="recommendation"
+                placeholder="Es especial para mí porque..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="category">Categoría sugerida</label>
+              <select name="category" id="category">
+                <option value="" disabled selected>Selecciona una categoría</option>
+                <option value="random">Aleatorio</option>
+                <option value="love">Amor</option>
+                <option value="good-vibes">Buen rollo</option>
+                <option value="celebration">Celebración</option>
+                <option value="motivation">Motivación</option>
+                <option value="sadness">Tristeza</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <button type="submit">Enviar</button>
+            </div>
+          </form>
+        </div>
       </div>
-
-      <p>Dinos qué canción debería estar en las playlists de <b lang="en">Good Vibrations</b>.</p>
-
-      <form action="" method="post">
-        <label for="title">Título de la canción</label>
-        <input type="text" name="title" id="title" placeholder="ej. Imagine">
-
-        <label for="artist">Artista</label>
-        <input type="text" name="artist" id="artist" placeholder="ej. John Lennon">
-
-        <label for="recommendation">¿Por qué la recomiendas?</label>
-        <textarea name="recommendation" id="recommendation"></textarea>
-
-        <select name="category" id="category">
-          <option value="" disabled selected>Selecciona una categoría</option>
-          <option value="random">Aleatorio</option>
-          <option value="love">Amor</option>
-          <option value="good-vibes">Buen rollo</option>
-          <option value="celebration">Celebración</option>
-          <option value="motivation">Motivación</option>
-          <option value="sadness">Tristeza</option>
-        </select>
-      </form>
     </section>
 
-    <section>
-      <h2>Tenemos criterio...</h2>
+    <section class="section white">
+      <h2 class="centered">Tenemos criterio...</h2>
 
       <p>Las canciones que encontrarás en <b lang="en">Good Vibrations</b> no se eligen al azar. Consideramos su calidad
         artística, el impacto cultural y social, su accesibilidad en plataformas abiertas y la historia detrás de la
@@ -133,24 +155,25 @@
 
   <footer>
 
-    <img src="img/logo-white.webp" alt="Logotipo de Good Vibrations">
+    <img src="img/logo-white.webp" alt="Logotipo de Good Vibrations" class="logo-footer">
 
-    <div>
+    <div class="meta">
       <p><abbr title="Universitat Oberta de Catalunya" lang="ca">UOC</abbr>, 2025. Adrián Galán Pacheco</p>
       <p>Para la asignatura <abbr title="HyperText Markup Language" lang="en">HTML</abbr> y <abbr
           title="Cascade StyleSheet">CSS</abbr></p>
     </div>
 
     <ul class="social">
-      <li><a href="" target="_blank"><img src="img/instagram.svg" alt="Logotipo de instagram"></a></li>
-      <li><a href="" target="_blank"><img src="img/youtube.svg" alt="Logotipo de youtube"></a></li>
+      <li><a href="" target="_blank"><img src="img/instagram.svg" alt="Logotipo de instagram" class="link-icon"></a>
+      </li>
+      <li><a href="" target="_blank"><img src="img/youtube.svg" alt="Logotipo de youtube" class="link-icon"></a></li>
     </ul>
 
     <ul class="legal">
-      <li><a href="">Política de privacidad</a></li>
-      <li><a href="">Política de <i lang="en">cookies</i></a></li>
-      <li><a href="">Aviso legal</a></li>
-      <li><a href="">Contacto</a></li>
+      <li><a href="" class="link-footer">Política de privacidad</a></li>
+      <li><a href="" class="link-footer">Política de <i lang="en">cookies</i></a></li>
+      <li><a href="" class="link-footer">Aviso legal</a></li>
+      <li><a href="" class="link-footer">Contacto</a></li>
     </ul>
 
   </footer>
